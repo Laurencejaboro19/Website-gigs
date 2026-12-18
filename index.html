@@ -25,6 +25,7 @@
   <nav aria-label="Main">
     <a href="#collection">Collection</a>
     <a href="#about">About</a>
+    <a href="#owner">Owner</a>
     <a href="#contact">Contact</a>
   </nav>
   <a class="btn btn-small" href="https://wa.me/2347089525276?text=Hello%20Reje%20Luxe%2C%20I%27d%20like%20to%20know%20more%20about%20your%20hair." target="_blank" rel="noopener">WhatsApp</a>
@@ -112,6 +113,19 @@
     </div>
   </section>
 
+  <section class="section owner" id="owner">
+    <div>
+      <p class="eyebrow">Meet the owner</p>
+      <h2>Rejoice</h2>
+      <p class="owner-role">Founder, Reje Luxe Hair N Crowns</p>
+      <p>Rejoice is the face behind Reje Luxe. Reach out to her directly for more information on any style.</p>
+      <div class="actions">
+        <a class="btn" href="https://wa.me/2347089525276?text=Hello%20Rejoice%2C%20I%27d%20like%20to%20know%20more%20about%20your%20hair." target="_blank" rel="noopener">Message Rejoice</a>
+      </div>
+    </div>
+    <figure class="owner-photo"><img loading="lazy" src="images/rejoice-owner.jpg" alt="Rejoice, owner of Reje Luxe Hair N Crowns" width="1000" height="1250"></figure>
+  </section>
+
   <section class="section contact" id="contact">
     <p class="eyebrow">Get in touch</p>
     <h2>There is more where this came from</h2>
@@ -140,7 +154,7 @@
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
     }, { threshold: 0.12 });
-    document.querySelectorAll('.card, .flyer, .range li').forEach(function (el) { el.classList.add('reveal'); io.observe(el); });
+    document.querySelectorAll('.card, .flyer, .range li, .owner-photo').forEach(function (el) { el.classList.add('reveal'); io.observe(el); });
   }
 </script>
 </body>
