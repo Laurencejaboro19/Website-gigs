@@ -131,7 +131,7 @@ a:focus-visible { outline: 2px solid var(--pink); outline-offset: 3px; }
 .owner-role { font-family: var(--serif); font-style: italic; font-size: 1.35rem; color: var(--pink); margin-top: 0.3rem; }
 .owner p:not(.eyebrow):not(.owner-role) { color: var(--muted); margin-top: 1rem; max-width: 30rem; }
 .owner-photo { aspect-ratio: 4 / 5; max-width: 460px; width: 100%; margin: 0 auto; overflow: hidden; border-radius: 999px 999px 18px 18px; border: 1px solid var(--line); box-shadow: 0 30px 70px rgba(0, 0, 0, 0.55); }
-.owner-photo img { object-position: 50% 20%; }
+.owner-photo img { object-position: 50% 0%; }
 
 /* contact */
 .contact { text-align: center; border-top: 1px solid var(--line); }
