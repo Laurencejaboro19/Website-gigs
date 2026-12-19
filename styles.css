@@ -166,3 +166,8 @@ footer { text-align: center; padding: 2.5rem 1.2rem 6rem; border-top: 1px solid 
   .reveal { opacity: 1; transform: none; transition: none; }
   .card img, .btn { transition: none; }
 }
+
+/* logo */
+.logo { margin: 0 0 1.2rem; max-width: 420px; background: none; -webkit-background-clip: border-box; background-clip: border-box; font-size: 0; }
+.logo img, .foot-logo { height: auto; border-radius: 18px; border: 1px solid var(--line); box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5); }
+.foot-logo { width: 150px; margin: 0 auto 0.9rem; border-radius: 12px; }
