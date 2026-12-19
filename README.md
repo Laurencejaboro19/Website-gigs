@@ -1,5 +1,5 @@
 # Website gigs
 
-## Reje Luxe Hair N Crowns
+## Reje Luxe Hairs
 
 Static one-page site (index.html, styles.css, images/). Deployed on Vercel.

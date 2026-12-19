@@ -130,7 +130,7 @@ a:focus-visible { outline: 2px solid var(--pink); outline-offset: 3px; }
 .owner h2 { font-size: clamp(3.2rem, 11vw, 5.5rem); color: var(--rose-2); }
 .owner-role { font-family: var(--serif); font-style: italic; font-size: 1.35rem; color: var(--pink); margin-top: 0.3rem; }
 .owner p:not(.eyebrow):not(.owner-role) { color: var(--muted); margin-top: 1rem; max-width: 30rem; }
-.owner-photo { aspect-ratio: 4 / 5; max-width: 460px; width: 100%; margin: 0 auto; overflow: hidden; border-radius: 999px 999px 18px 18px; border: 1px solid var(--line); box-shadow: 0 30px 70px rgba(0, 0, 0, 0.55); }
+.owner-photo { aspect-ratio: 824 / 985; max-width: 460px; width: 100%; margin: 0 auto; overflow: hidden; border-radius: 999px 999px 18px 18px; border: 1px solid var(--line); box-shadow: 0 30px 70px rgba(0, 0, 0, 0.55); }
 .owner-photo img { object-position: 50% 0%; }
 
 /* contact */
@@ -171,3 +171,6 @@ footer { text-align: center; padding: 2.5rem 1.2rem 6rem; border-top: 1px solid 
 .logo { margin: 0 0 1.2rem; max-width: 420px; background: none; -webkit-background-clip: border-box; background-clip: border-box; font-size: 0; }
 .logo img, .foot-logo { height: auto; border-radius: 18px; border: 1px solid var(--line); box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5); }
 .foot-logo { width: 150px; margin: 0 auto 0.9rem; border-radius: 12px; }
+
+.brand { white-space: nowrap; font-size: clamp(1rem, 4.2vw, 1.45rem); letter-spacing: 0.05em; }
+.brand svg { flex: none; width: 26px; }
